@@ -29,10 +29,12 @@ REFLEX preserves each token's pretrained router ranking and organizes expert-cou
 
 ```text
 REFLEX/
-|-- Appendix.pdf                     # Full paper appendix
 |-- requirements.txt                 # Python dependencies
 |-- assets/
 |   `-- framework.png                # README framework figure
+|-- paper/
+|   |-- main.pdf                     # Main paper
+|   `-- appendix.pdf                 # Appendix
 |-- reflex/
 |   |-- __init__.py
 |   |-- allocator.py                 # Smooth native-bounded RRB and commitment-safe FGER
@@ -106,6 +108,7 @@ If this repository is useful for your research, please cite our paper:
   title     = {REFLEX: Rethinking MoE Inference as Refinement-Aware Compute Allocation in Diffusion Language Models},
   author    = {Xiang Xia and Cheng Yan and Yiming Zhang and Jiazheng Liu and Hongyu Zhang and Wuyang Zhang},
   booktitle = {Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI)},
+  address   = {Montreal, Canada},
   year      = {2027}
 }
 ```
