@@ -1,0 +1,8 @@
+torch>=2.4
+transformers>=4.49.0
+lm_eval[math]>=0.4.8
+accelerate>=0.34.2
+datasets
+evaluate
+numpy
+tqdm
